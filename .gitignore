@@ -23,3 +23,6 @@ __pycache__/
 *.log
 .env
 .env.*
+
+# 本地 DOM 测试工具（jsdom），不入库
+.testtools/

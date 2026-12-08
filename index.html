@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>分屏海滩的潮池盖印 · 图形入口</title>
+<link rel="stylesheet" href="styles/app.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark">潮池</span>
+    <h1>分屏海滩的潮池盖印</h1>
+  </div>
+  <nav class="topnav">
+    <button class="nav-btn" data-route="lobby">入口台</button>
+    <button class="nav-btn" data-route="play">游戏界面</button>
+    <button class="nav-btn" data-route="safe">分屏安全区</button>
+  </nav>
+</header>
+
+<main id="view-root" class="view-root"></main>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<footer class="footer">
+  <span>两席共一张吸水纸 · 湿纸方能过潮沟 · 近席先印得完整拓片却抹去隐纹</span>
+</footer>
+
+<script src="js/engine.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/glyphs.js"></script>
+<script src="js/safe.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
